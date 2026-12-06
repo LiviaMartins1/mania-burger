@@ -2,12 +2,15 @@
 
 header{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-around;                  ;
     align-items: center;
     background-color: var(--color-primary);
-    padding: 15px 0;
+    padding: 13px 14px ;
 }
-
+.logo img {
+  height: 60px;            
+  display: block;
+}
 ul{
     display: flex;
     gap: 20px;
@@ -19,3 +22,22 @@ li a{
     text-decoration: none;
    
 }
+
+.btn-primary{
+    background-color: var(--color-CheeseYellow);
+    color: var(--color-OffWhite);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: var(--font-size-body);
+    border-radius: 5px;
+}
+
+.btn-outline{
+    color: var(--color-OffWhite);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: var(--font-size-body);
+    border-radius: 10px;
+    border: 1px solid var(--color-OffWhite);
+}
+
