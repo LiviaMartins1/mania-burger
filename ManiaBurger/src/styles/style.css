@@ -1,0 +1,21 @@
+@import url(./global.css);
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-primary);
+    padding: 15px 0;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+li a{ 
+    color: var(--color-OffWhite);
+    text-decoration: none;
+   
+}
