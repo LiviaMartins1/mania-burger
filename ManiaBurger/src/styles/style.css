@@ -94,3 +94,95 @@ h1{
     gap: 15px
 
 }
+.section-cardapio{
+    background-color: var(--color-primary);
+    padding: 70px 80px;
+    margin-top: 64px;
+}
+
+.section-cardapio h2{
+    display: flex;
+    justify-content: center;
+    color: var(--color-OffWhite);
+    font-family: var(--font-title);
+    font-size: var(-font-size-h2);
+    font-weight: 400;
+    margin-bottom: 70px;
+}
+
+.cardapio-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px 13px;
+}
+.cardapio-line{
+    display: flex;
+    gap: 33px;
+}
+
+.cardapio-card{
+    width: 347px;
+    background-color: var(--color-black);
+    padding-bottom:16px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    color: var(--color-OffWhite);
+}
+
+.cardapio-card img{
+    width:100%;
+    margin-bottom: 13px;
+}
+
+.cardapio-card h3{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+    font-weight: 400;
+    margin-bottom: 13px;
+    padding: 0 5px;
+}
+
+.cardapio-card p{
+    color: var(--color-OffWhite);
+    font-family: var(--font-size-body);
+    line-height: 13px;
+    margin-bottom: 13px;;
+}
+.card-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+
+.card-preco h4{
+    color: var(--color-OffWhite);
+    font-size: var(--font-size-h4);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.card-footer h4 small, .card-preco h4 span{
+    font-size: var(  --font-size-caption);
+  
+}
+.card-preco span{
+    color: var(--color-CheeseYellow);
+    
+   
+}
+
+.btn-pedir{
+    padding:5px 20px;
+    background-color: var(--color-CheeseYellow);
+    color: var(--color-black);
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-family: var(--font-size-body);
+    border-radius: 10px;
+    text-decoration: none;
+}
+
