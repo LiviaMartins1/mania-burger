@@ -35,7 +35,7 @@ li a{
 
 .btn-primary{
     background-color: var(--color-CheeseYellow);
-    color: var(--color-OffWhite);
+    color: var(--color-black);
     padding: 10px 20px;
     text-decoration: none;
     font-family: var(--font-size-body);
