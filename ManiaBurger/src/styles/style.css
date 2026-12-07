@@ -7,7 +7,14 @@ header{
     gap: 200px;
     background-color: var(--color-primary);
     padding: 13px 14px ;
+    margin-bottom: 77px;
+   
 }
+
+body {
+  background-color: var(--color-black)
+}
+
 .logo img {
   height: 60px;            
   display: block;
@@ -44,3 +51,46 @@ li a{
     border: 1px solid var(--color-OffWhite);
 }
 
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:25px;
+    background-color: var(--color-primary);
+    padding: 59px 0;
+   
+}
+.main-content{
+
+    display: flex;
+    flex-direction: column;
+    gap:25px;
+}
+
+
+h1{
+    color: var(--color-OffWhite);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h1);
+    font-weight: 400;
+    line-height: 64px; 
+}
+
+.text-highlight{
+    color: var(--color-CheeseYellow);
+}
+
+.main-content p{
+    color: var(--color-OffWhite);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    width: 435px;
+    line-height: 22px;
+}
+
+.main-content nav{
+    display: flex;
+    gap: 15px
+
+}
