@@ -4,7 +4,6 @@
 header {
     display: flex;
     justify-content: space-around;
-    ;
     align-items: center;
     gap: 200px;
     background-color: var(--color-primary);
